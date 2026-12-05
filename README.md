@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Navid 👋
 
-<!--
-**Navid07s/Navid07s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer based in Pune, India. Former Assistant Professor of Computer Science.
 
-Here are some ideas to get you started:
+## What I work with
+- **Frontend:** React.js, Tailwind CSS, JavaScript, HTML, CSS
+- **Backend:** ASP.NET Core (Web API, MVC), C#, Node.js, Express.js
+- **Databases:** MongoDB, Microsoft SQL Server
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+- Employee management app: React + ASP.NET Core Web API
+- Login system with PBKDF2 password hashing: ASP.NET, C#
+- U-Vision database: SQL Server (in progress)
+
+## Contact
+[LinkedIn](https://linkedin.com/in/navidmaniyar) · navid.07s@gmail.com
